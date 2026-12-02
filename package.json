@@ -1,0 +1,31 @@
+{
+  "name": "@incodesk/mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) stdio connector for IncoDesk (incodesk.com): China 18-digit USCC supplier verification, 5,613 WCO HS6 tariff lookup, true landed cost math, and ChinaBrandPath China Ground Team fulfillment.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "incodesk-mcp": "./bin/incodesk-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/incodesk-mcp.mjs",
+    "test": "node ./test-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "incodesk",
+    "chinabrandpath",
+    "import-export",
+    "landed-cost",
+    "hs-code",
+    "uscc"
+  ]
+}
