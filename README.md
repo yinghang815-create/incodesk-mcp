@@ -27,9 +27,17 @@ Connect **Claude Desktop**, **Claude Code**, **OpenAI Codex**, or **OpenClaw** d
 
 ## Quick Setup
 
+### 0. Remote Streamable HTTP (Zero Local Install)
+
+Connect directly to the hosted IncoDesk MCP endpoint over Streamable HTTP:
+
+- **Endpoint:** `https://incodesk.com/api/mcp`
+- **Homepage / Docs:** `https://incodesk.com/`
+- **Web Workbench Companion:** `https://tools.chinabrandpath.com/`
+
 ### 1. Claude Desktop (`claude_desktop_config.json`)
 
-Add `incodesk` to your `claude_desktop_config.json`:
+Add `incodesk` to your `claude_desktop_config.json` (using `github:yinghang815-create/incodesk-mcp` or a local clone):
 
 - **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
@@ -39,9 +47,9 @@ Add `incodesk` to your `claude_desktop_config.json`:
   "mcpServers": {
     "incodesk": {
       "command": "npx",
-      "args": ["-y", "@incodesk/mcp-server"],
+      "args": ["-y", "github:yinghang815-create/incodesk-mcp"],
       "env": {
-        "INCODESK_API_URL": "https://tools.chinabrandpath.com/api/mcp",
+        "INCODESK_API_URL": "https://incodesk.com/api/mcp",
         "INCODESK_TOKEN": "your_optional_incodesk_api_token"
       }
     }
@@ -51,13 +59,19 @@ Add `incodesk` to your `claude_desktop_config.json`:
 
 ### 2. Claude Code (`claude mcp add`)
 
-Register `@incodesk/mcp-server` in your user or project scope:
+Register IncoDesk MCP in your user or project scope:
+
+```bash
+claude mcp add --transport http incodesk https://incodesk.com/api/mcp
+```
+
+Or via stdio:
 
 ```bash
 claude mcp add incodesk \
-  -e INCODESK_API_URL=https://tools.chinabrandpath.com/api/mcp \
+  -e INCODESK_API_URL=https://incodesk.com/api/mcp \
   -e INCODESK_TOKEN=your_optional_incodesk_api_token \
-  -- npx -y @incodesk/mcp-server
+  -- npx -y github:yinghang815-create/incodesk-mcp
 ```
 
 ### 3. OpenAI Codex (`~/.codex/config.toml`)
@@ -67,10 +81,10 @@ Add the server block to `~/.codex/config.toml` (also compatible with OpenClaw st
 ```toml
 [mcp_servers.incodesk]
 command = "npx"
-args = ["-y", "@incodesk/mcp-server"]
+args = ["-y", "github:yinghang815-create/incodesk-mcp"]
 
 [mcp_servers.incodesk.env]
-INCODESK_API_URL = "https://tools.chinabrandpath.com/api/mcp"
+INCODESK_API_URL = "https://incodesk.com/api/mcp"
 INCODESK_TOKEN = "your_optional_incodesk_api_token"
 ```
 
