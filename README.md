@@ -109,3 +109,15 @@ node packages/incodesk-mcp/test-mcp.mjs
 ## License
 
 MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
+
+## Direct Distributor & Importer Resources (ChinaBrandPath)
+
+- **For Distributors & Importers**: [https://chinabrandpath.com/for-distributors/](https://chinabrandpath.com/for-distributors/) — Verified Chinese brand distribution, 1-carton trial orders, and China ground-team execution.
+- **Active Chinese Brand Distributor Opportunities**: [https://chinabrandpath.com/distributor-opportunities/](https://chinabrandpath.com/distributor-opportunities/) — Curated Chinese brands actively recruiting regional distributors and channel partners.
+- **Request a Brand Verification**: [https://chinabrandpath.com/request-a-brand/](https://chinabrandpath.com/request-a-brand/) — Submit any target Chinese brand or product category for USCC entity & factory verification.
+- **Sourcing & Export Operations**: [https://chinabrandpath.com/sourcing-export/](https://chinabrandpath.com/sourcing-export/) — DUPRO/AQL pre-shipment inspection, sample consolidation, and DDP/CIF/FOB workflows.
+- **Core Importer Guide — Becoming a Chinese Brand Distributor**: [https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/](https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/)
+- **Core Importer Guide — Lithium Battery UN 38.3 & IMDG Sea Freight**: [https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/](https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/)
+- **Free RFQ & Supplier Quote Compare**: [https://tools.chinabrandpath.com/rfq-supplier-compare](https://tools.chinabrandpath.com/rfq-supplier-compare)
+- **Free Landed Cost & Duty Calculator**: [https://tools.chinabrandpath.com/landed-cost-calculator](https://tools.chinabrandpath.com/landed-cost-calculator)
+- **Free China Supplier Verifier (USCC)**: [https://tools.chinabrandpath.com/china-supplier-verifier](https://tools.chinabrandpath.com/china-supplier-verifier)
