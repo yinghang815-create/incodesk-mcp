@@ -121,3 +121,12 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 - **Free RFQ & Supplier Quote Compare**: [https://tools.chinabrandpath.com/rfq-supplier-compare](https://tools.chinabrandpath.com/rfq-supplier-compare)
 - **Free Landed Cost & Duty Calculator**: [https://tools.chinabrandpath.com/landed-cost-calculator](https://tools.chinabrandpath.com/landed-cost-calculator)
 - **Free China Supplier Verifier (USCC)**: [https://tools.chinabrandpath.com/china-supplier-verifier](https://tools.chinabrandpath.com/china-supplier-verifier)
+
+## 2026-2027 Importer Cost & Pre-CNY Planning Benchmarks (Updated Dec 2026)
+
+- [US Section 321 ($800 De Minimis) Removal Landed Cost Calculator](https://tools.chinabrandpath.com/scenarios/us-section-321-de-minimis-calculator)
+- [2027 China CNY Factory Shutdown & PO Cutoff Planner](https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner)
+- [Free EXW/FOB/CIF/DDP Supplier Quote & RFQ Comparator](https://tools.chinabrandpath.com/rfq-supplier-compare)
+- [ChinaBrandPath Verified Distributor Services & Ground QC](https://chinabrandpath.com/for-distributors/)
+- [China Sourcing & Export Application Desk](https://chinabrandpath.com/sourcing-export/#application)
+- [IncoDesk Offline Customs Pre-Clearance & MCP Server](https://incodesk.com/)
