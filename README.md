@@ -133,3 +133,9 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 
 - [Free Commercial Invoice & Packing List Generator (PDF/Excel)](https://tools.chinabrandpath.com/commercial-invoice-packing-list-generator)
 - [Free LCL CBM Calculator & China Freight Quote Audit](https://tools.chinabrandpath.com/lcl-quote-audit)
+
+
+### 2026-27 Pre-Payment USCC, Container LFD & Portuguese Importer Suite
+- [Free China Supplier 18-Digit USCC & Wire Fraud Check](https://tools.chinabrandpath.com/china-supplier-verifier)
+- [Free Container Last Free Day (LFD) & Demurrage Calculator](https://tools.chinabrandpath.com/container-lfd-demurrage-tracker)
+- [Calculadora de Importação da China Grátis (PT)](https://tools.chinabrandpath.com/?lang=pt)
