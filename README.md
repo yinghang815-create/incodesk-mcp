@@ -139,3 +139,8 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 - [Free China Supplier 18-Digit USCC & Wire Fraud Check](https://tools.chinabrandpath.com/china-supplier-verifier)
 - [Free Container Last Free Day (LFD) & Demurrage Calculator](https://tools.chinabrandpath.com/container-lfd-demurrage-tracker)
 - [Calculadora de Importação da China Grátis (PT)](https://tools.chinabrandpath.com/?lang=pt)
+
+### 2026-12-28 Pre-Shipment Tariff, B2B Spec Sheet & Workbench Directory
+- [18 Free China Import Calculators Directory](https://tools.chinabrandpath.com/tools) — zero-login WCO HS6, DDP/CIF/FOB landed cost, USCC, LFD & AQL with PDF/Excel export
+- [Free 6-Digit WCO HS Code Lookup (11 Languages)](https://tools.chinabrandpath.com/hs-code-lookup) — instant search across 5,613 WCO headings (ZH: [HS海关编码查询](https://tools.chinabrandpath.com/hs-code-lookup?lang=zh-cn))
+- [B2B Spec Sheet & China Brand Distributor Pitch Kit](https://tools.chinabrandpath.com/china-brand-kit) — standardize technical specs, certifications & trial MOQ terms
