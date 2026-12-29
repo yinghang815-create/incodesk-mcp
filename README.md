@@ -144,3 +144,10 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 - [18 Free China Import Calculators Directory](https://tools.chinabrandpath.com/tools) — zero-login WCO HS6, DDP/CIF/FOB landed cost, USCC, LFD & AQL with PDF/Excel export
 - [Free 6-Digit WCO HS Code Lookup (11 Languages)](https://tools.chinabrandpath.com/hs-code-lookup) — instant search across 5,613 WCO headings (ZH: [HS海关编码查询](https://tools.chinabrandpath.com/hs-code-lookup?lang=zh-cn))
 - [B2B Spec Sheet & China Brand Distributor Pitch Kit](https://tools.chinabrandpath.com/china-brand-kit) — standardize technical specs, certifications & trial MOQ terms
+
+### 2026-12-29 Regulatory & Day 5 Importer Updates (Jinhua Wozan Technology Co., Ltd.)
+- [EU F-Gas 2027 GWP 150 Ban: Heat Pump, AC & Chiller Importer Guide](https://chinabrandpath.com/guides/eu-fgas-2027-gwp-150-ban-heat-pump-ac-chiller-importer-guide/)
+- [China Supplier 18-Digit USCC & Wire Anti-Fraud Verifier (CN/11 Locales)](https://tools.chinabrandpath.com/china-supplier-verifier?lang=zh-cn)
+- [Free Mexico Import Duty Calculator (16% IVA, IGI & Pedimento A1)](https://tools.chinabrandpath.com/scenarios/mexico-16-iva-pedimento-calculator)
+- [China Import Calculators Hub (Russian & 11 Locales)](https://tools.chinabrandpath.com/?lang=ru)
+- [For Distributors](https://chinabrandpath.com/for-distributors/) | [Distributor Opportunities](https://chinabrandpath.com/distributor-opportunities/) | [IncoDesk Local Workstation & MCP](https://incodesk.com/)
