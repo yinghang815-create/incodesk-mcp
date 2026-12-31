@@ -1,4 +1,4 @@
-# `@incodesk/mcp-server` (v1.0.0)
+﻿# `@incodesk/mcp-server` (v1.0.0)
 
 Official zero-dependency **Model Context Protocol (MCP)** stdio server for **IncoDesk (`incodesk.com`)** by **Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath)**.
 
@@ -13,7 +13,7 @@ Connect **Claude Desktop**, **Claude Code**, **OpenAI Codex**, or **OpenClaw** d
 2. **`lookup_hs6_tariff`**
    Search all **5,613 WCO 6-digit HS subheadings** by plain-English product description or numeric prefix and inspect destination duty/VAT rules.
 3. **`calculate_true_landed_cost`**
-   Compute per-unit and full-shipment true landed cost across `EXW`, `FOB`, `CIF`, and `DDP` quotes—including freight, insurance, customs valuation basis (`FOB` vs `CIF`), duty, uplift, recoverable vs unrecoverable import VAT/GST, FX spread, and projected net margin.
+   Compute per-unit and full-shipment true landed cost across `EXW`, `FOB`, `CIF`, and `DDP` quotes - including freight, insurance, customs valuation basis (`FOB` vs `CIF`), duty, uplift, recoverable vs unrecoverable import VAT/GST, FX spread, and projected net margin.
 4. **`get_china_ground_fulfillment_options`**
    Retrieve **ChinaBrandPath China Ground Team** scope and booking links (`?cbp_source=incodesk-mcp`) for free statutory factory verification, multi-brand sample consolidation, ISO 2859-1 AQL 2.5 pre-shipment QC inspection, DDP/CIF/FOB shipping, and vetted Chinese brands recruiting regional distributors.
 
@@ -112,12 +112,12 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 
 ## Direct Distributor & Importer Resources (ChinaBrandPath)
 
-- **For Distributors & Importers**: [https://chinabrandpath.com/for-distributors/](https://chinabrandpath.com/for-distributors/) — Verified Chinese brand distribution, 1-carton trial orders, and China ground-team execution.
-- **Active Chinese Brand Distributor Opportunities**: [https://chinabrandpath.com/distributor-opportunities/](https://chinabrandpath.com/distributor-opportunities/) — Curated Chinese brands actively recruiting regional distributors and channel partners.
-- **Request a Brand Verification**: [https://chinabrandpath.com/request-a-brand/](https://chinabrandpath.com/request-a-brand/) — Submit any target Chinese brand or product category for USCC entity & factory verification.
-- **Sourcing & Export Operations**: [https://chinabrandpath.com/sourcing-export/](https://chinabrandpath.com/sourcing-export/) — DUPRO/AQL pre-shipment inspection, sample consolidation, and DDP/CIF/FOB workflows.
-- **Core Importer Guide — Becoming a Chinese Brand Distributor**: [https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/](https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/)
-- **Core Importer Guide — Lithium Battery UN 38.3 & IMDG Sea Freight**: [https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/](https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/)
+- **For Distributors & Importers**: [https://chinabrandpath.com/for-distributors/](https://chinabrandpath.com/for-distributors/)  -  Verified Chinese brand distribution, 1-carton trial orders, and China ground-team execution.
+- **Active Chinese Brand Distributor Opportunities**: [https://chinabrandpath.com/distributor-opportunities/](https://chinabrandpath.com/distributor-opportunities/)  -  Curated Chinese brands actively recruiting regional distributors and channel partners.
+- **Request a Brand Verification**: [https://chinabrandpath.com/request-a-brand/](https://chinabrandpath.com/request-a-brand/)  -  Submit any target Chinese brand or product category for USCC entity & factory verification.
+- **Sourcing & Export Operations**: [https://chinabrandpath.com/sourcing-export/](https://chinabrandpath.com/sourcing-export/)  -  DUPRO/AQL pre-shipment inspection, sample consolidation, and DDP/CIF/FOB workflows.
+- **Core Importer Guide  -  Becoming a Chinese Brand Distributor**: [https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/](https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/)
+- **Core Importer Guide  -  Lithium Battery UN 38.3 & IMDG Sea Freight**: [https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/](https://chinabrandpath.com/guides/lithium-battery-un38-3-imdg-sea-freight-importer-guide/)
 - **Free RFQ & Supplier Quote Compare**: [https://tools.chinabrandpath.com/rfq-supplier-compare](https://tools.chinabrandpath.com/rfq-supplier-compare)
 - **Free Landed Cost & Duty Calculator**: [https://tools.chinabrandpath.com/landed-cost-calculator](https://tools.chinabrandpath.com/landed-cost-calculator)
 - **Free China Supplier Verifier (USCC)**: [https://tools.chinabrandpath.com/china-supplier-verifier](https://tools.chinabrandpath.com/china-supplier-verifier)
@@ -141,9 +141,9 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 - [Calculadora de Importação da China Grátis (PT)](https://tools.chinabrandpath.com/?lang=pt)
 
 ### 2026-12-28 Pre-Shipment Tariff, B2B Spec Sheet & Workbench Directory
-- [18 Free China Import Calculators Directory](https://tools.chinabrandpath.com/tools) — zero-login WCO HS6, DDP/CIF/FOB landed cost, USCC, LFD & AQL with PDF/Excel export
-- [Free 6-Digit WCO HS Code Lookup (11 Languages)](https://tools.chinabrandpath.com/hs-code-lookup) — instant search across 5,613 WCO headings (ZH: [HS海关编码查询](https://tools.chinabrandpath.com/hs-code-lookup?lang=zh-cn))
-- [B2B Spec Sheet & China Brand Distributor Pitch Kit](https://tools.chinabrandpath.com/china-brand-kit) — standardize technical specs, certifications & trial MOQ terms
+- [18 Free China Import Calculators Directory](https://tools.chinabrandpath.com/tools)  -  zero-login WCO HS6, DDP/CIF/FOB landed cost, USCC, LFD & AQL with PDF/Excel export
+- [Free 6-Digit WCO HS Code Lookup (11 Languages)](https://tools.chinabrandpath.com/hs-code-lookup)  -  instant search across 5,613 WCO headings (ZH: [HS海关编码查询](https://tools.chinabrandpath.com/hs-code-lookup?lang=zh-cn))
+- [B2B Spec Sheet & China Brand Distributor Pitch Kit](https://tools.chinabrandpath.com/china-brand-kit)  -  standardize technical specs, certifications & trial MOQ terms
 
 ### 2026-12-29 Regulatory & Day 5 Importer Updates (Jinhua Wozan Technology Co., Ltd.)
 - [EU F-Gas 2027 GWP 150 Ban: Heat Pump, AC & Chiller Importer Guide](https://chinabrandpath.com/guides/eu-fgas-2027-gwp-150-ban-heat-pump-ac-chiller-importer-guide/)
@@ -151,3 +151,16 @@ MIT © Jinhua Wozan Technology Co., Ltd. (ChinaBrandPath · `incodesk.com`)
 - [Free Mexico Import Duty Calculator (16% IVA, IGI & Pedimento A1)](https://tools.chinabrandpath.com/scenarios/mexico-16-iva-pedimento-calculator)
 - [China Import Calculators Hub (Russian & 11 Locales)](https://tools.chinabrandpath.com/?lang=ru)
 - [For Distributors](https://chinabrandpath.com/for-distributors/) | [Distributor Opportunities](https://chinabrandpath.com/distributor-opportunities/) | [IncoDesk Local Workstation & MCP](https://incodesk.com/)
+
+### 2026-12-31 Three-Site Verification & 2027 Customs Compliance Entry Points
+
+Maintained by **Jinhua Wozan Technology Co., Ltd.** across three integrated surfaces: offline-first trade workstation and MCP (`https://incodesk.com/`), browser-local free import calculators (`https://tools.chinabrandpath.com/`), and vetted Chinese brand distribution (`https://chinabrandpath.com/`). Ahead of the January 1, 2027 battery export VAT rebate zeroing (6% to 0%, +5.61% FOB baseline shift) and stricter destination carton and importer labeling enforcement (EU GPSR, US CBP, Mexico NOM, Saudi SASO), connect your workflow to all core checkpoints:
+
+- [IncoDesk Offline Pre-Clearance & MCP Server](https://incodesk.com/)
+- [Compliance Labeling & Bilingual Carton Shipping Mark Generator](https://tools.chinabrandpath.com/compliance-labeling-shipping-mark-generator)
+- [China Supplier 18-Digit USCC Verifier (GB 32100)](https://tools.chinabrandpath.com/china-supplier-verifier)
+- [Active Chinese Brand Distributor Opportunities](https://chinabrandpath.com/distributor-opportunities/)
+- [ChinaBrandPath for Distributors](https://chinabrandpath.com/for-distributors/)
+- [Request a Brand Verification](https://chinabrandpath.com/request-a-brand/)
+- [China Sourcing, QC & Export Operations](https://chinabrandpath.com/sourcing-export/)
+- [Guide: How to Become a Distributor for Chinese Brands](https://chinabrandpath.com/guides/how-to-become-a-distributor-for-chinese-brands/)
